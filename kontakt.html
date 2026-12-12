@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TehnoShop - Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TehnoShop</h1>
+
+        
+<nav>
+    <div class="dropdown">
+        <a href="index.html">Početna ▼</a>
+
+        <div class="dropdown-sadrzaj">
+            <a href="proizvodi.html">Proizvodi</a>
+            <a href="kontakt.html">Kontakt</a>
+        </div>
+    </div>
+</nav>
+
+    </header>
+
+    <main>
+        <section class="sadrzaj">
+            <h2>Kontaktirajte nas</h2>
+            <p>Ako imate pitanje, pošaljite nam poruku.</p>
+
+            <div class="kontakt">
+                <form action="#" method="post">
+
+                    <label for="ime">Ime i prezime:</label>
+                    <input type="text" id="ime" name="ime" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="tema">Tema:</label>
+                    <select id="tema" name="tema">
+                        <option>Informacije o proizvodu</option>
+                        <option>Porudžbina</option>
+                        <option>Ostalo</option>
+                    </select>
+
+                    <label for="poruka">Poruka:</label>
+                    <textarea id="poruka" name="poruka" rows="5" required></textarea>
+
+                    <button type="submit">Pošalji poruku</button>
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 TehnoShop - Sva prava zadržana.</p>
+    </footer>
+
+</body>
+</html>
